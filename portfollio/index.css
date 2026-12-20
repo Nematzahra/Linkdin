@@ -14,21 +14,23 @@ body{
     max-width: 1200px;
     grid-template-columns: 350px 1fr;
     gap: 40px;
-    padding-top: 40px;
+     padding-top: 20px;
     margin: auto;
 }
 .sidebar{
-    height: 90vh;
+    height: 95vh;
     background-color: #2a2a2a;
     border-radius: 16px;
     border: 1px solid #3a3a3a;
     padding: 40px;
+    margin-bottom: 20px;
 }
 .main-content{
     height: 90vh;
     background-color: #2a2a2a;
     border-radius: 16px;
     border: 1px solid #3a3a3a;
+    padding: 40px;
 }
 .profile-info{
     text-align: center;
@@ -38,7 +40,7 @@ height: 120px;
 width: 120px;
 border-radius: 50%;
 border:5px solid #3a3a3a3a;
-margin-top: 20px;
+margin-top: 10px;
 }
 .profile-info h3{
     font-size: 1.5rem;
@@ -64,12 +66,44 @@ margin-top: 20px;
 }
 .label{
     color: #a0a0a0;
-    font-size: 0.8rem;
+    font-size: 18px;
     font-weight: 500;
 }
 .value{
     color: #a0a0a0;
-    font-size: 0.8rem;
+    font-size: 15px;
     font-weight: 500;
     text-decoration: none;
+}
+.email, .phone, .location{
+    margin-bottom: 15px;
+    
+}
+.Social{
+    margin-top: 20px;
+    border-top: 2px solid #3a3a3a;
+    padding-top: 20px;
+    text-align: center;
+    font-size: 25px;
+}
+#navigation{
+   padding-bottom: 20px;
+   
+    margin-bottom: 15px;
+    border-bottom: 2px solid #3a3a3a;
+}
+nav{
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+    
+}
+nav a{
+    color: #a0a0a0;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.5s ease;
+}
+.active, nav a:hover{
+    color: #ffbf0f;
 }
