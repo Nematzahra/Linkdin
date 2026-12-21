@@ -6,135 +6,95 @@
 body{
     background-color: #1e1e1e;
     font-family: sans-serif;
-    color: white;
+    color: #a0a0a0;
     line-height: 1.6;
 }
-.main-container{
+.container{
     display: grid;
-    max-width: 1200px;
     grid-template-columns: 350px 1fr;
+    max-width: 1200px;
     gap: 40px;
-     padding-top: 20px;
+    padding-top: 40px;
     margin: auto;
+    
 }
 .sidebar{
-    height: 95vh;
-    background-color: #2a2a2a;
-    border-radius: 16px;
-    border: 1px solid #3a3a3a;
-    padding: 40px;
-    margin-bottom: 20px;
-}
-.main-content{
     height: 90vh;
     background-color: #2a2a2a;
-    border-radius: 16px;
-    border: 1px solid #3a3a3a;
+    border-radius: 15px ;
+    padding: 10%;
+}
+.content{ 
+     height: 90vh;
+    background-color: #2a2a2a;
+    border-radius: 15px ;
     padding: 40px;
 }
 .profile-info{
     text-align: center;
 }
 .profile-info img{
-height: 120px;
-width: 120px;
-border-radius: 50%;
-border:5px solid #3a3a3a3a;
-margin-top: 10px;
+    height: 120px;
+    width: 120px;
+    border-radius: 100%;
+    margin-top: 5%;
+    border-color: 2px solid #2a2a2a;
 }
 .profile-info h3{
-    font-size: 1.5rem;
-    font-weight: 700;
-    margin-top: 20px;
-    color: white;
-}
-.profile-info p{
-    color: #ecfa1f;
-    font-size: small;
-    background-color: #1e1e1e;
-    padding: 5px 15px;
-    border: 1px solid #3a3a3a;
-    margin-top: 10px;
-    border-radius: 8px;
-    display: inline-block;
-    font-size: 0.8rem;
-} 
-.Contact{
-    margin-top: 20px;
-    border-top: 2px solid #3a3a3a;
-    padding-top: 20px;
-}
-.label{
-    color: white;
-    font-size: 18px;
-    font-weight: 500;
-}
-.value{
-    color: white;
-    font-size: 15px;
-    font-weight: 500;
-    text-decoration: none;
-}
-.email, .phone, .location{
-    margin-bottom: 15px;
-    
-}
-.Social{
-    margin-top: 20px;
-    border-top: 2px solid #3a3a3a;
-    padding-top: 20px;
-    text-align: center;
     font-size: 25px;
 }
-#navigation{
-   padding-bottom: 20px;
-   
-    margin-bottom: 15px;
-    border-bottom: 2px solid #3a3a3a;
-}
-nav{
-    display: flex;
-    justify-content: flex-end;
-    gap: 20px;
-    
-}
-nav a{
-    color: white;
-    text-decoration: none;
-    font-weight: 500;
-    transition: color 0.5s ease;
-}
-.active, nav a:hover{
-    color: #ffbf0f;
-}
-/* about section */
-h1{
-    font-weight: bolder;    
+.profile-info p{
+   color: rgb(229, 229, 11);
+    display: inline-block;
+    border-radius: 10px;
+    background-color: #1e1e1e;
+    padding: 10px 20px;
+    margin-top: 5px;
+   border: 2px solid black;
+   font-weight: bold;
 }
 .line{
-    width: 25vh;
-    background: orange;
-    transition: 0.5s;
-    height: 4px;
+    border: 1.5px solid #1e1e1e;
+    margin: 5%;
 }
-.box:hover .line{
-    width: 110vh;
+.value{
+    text-decoration: none;
+    color: #a0a0a0;
 }
-.box:hover h1{
-    color: #ffbf0f;
+
+.phone{
+    margin-top: 10px;
 }
-p{
-    margin-top: 15px;
-    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-se rif;
+.location{
+    margin-top: 10px;
 }
-.box{
-    margin-bottom: 20px;
-}
-.grid-container{
+.social {
     display: flex;
-    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
-    gap: 40px;
+    justify-content: center;
+    gap: 5px;
 }
-.grid-container item i {
-    height: 50vh;
+.navigation{
+   
+    border-bottom: 2px solid #1e1e1e;
+    padding-bottom: 20px;
+   
+}
+nav{
+     display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+   
+}
+.navigation a{
+ text-decoration: none;
+ color: #a0a0a0;
+}
+.active{
+    color: rgb(229, 131, 25);
+}
+h1{
+    margin: 20px;
+    border-bottom: 4px solid #1e1e1e;
+    bo
+
 }
