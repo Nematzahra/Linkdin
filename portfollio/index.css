@@ -6,7 +6,7 @@
 body{
     background-color: #1e1e1e;
     font-family: sans-serif;
-    color: #a0a0a0;
+    color: white;
     line-height: 1.6;
 }
 .main-container{
@@ -46,7 +46,7 @@ margin-top: 10px;
     font-size: 1.5rem;
     font-weight: 700;
     margin-top: 20px;
-    color: #e0e0e0;
+    color: white;
 }
 .profile-info p{
     color: #ecfa1f;
@@ -65,12 +65,12 @@ margin-top: 10px;
     padding-top: 20px;
 }
 .label{
-    color: #a0a0a0;
+    color: white;
     font-size: 18px;
     font-weight: 500;
 }
 .value{
-    color: #a0a0a0;
+    color: white;
     font-size: 15px;
     font-weight: 500;
     text-decoration: none;
@@ -99,11 +99,42 @@ nav{
     
 }
 nav a{
-    color: #a0a0a0;
+    color: white;
     text-decoration: none;
     font-weight: 500;
     transition: color 0.5s ease;
 }
 .active, nav a:hover{
     color: #ffbf0f;
+}
+/* about section */
+h1{
+    font-weight: bolder;    
+}
+.line{
+    width: 25vh;
+    background: orange;
+    transition: 0.5s;
+    height: 4px;
+}
+.box:hover .line{
+    width: 110vh;
+}
+.box:hover h1{
+    color: #ffbf0f;
+}
+p{
+    margin-top: 15px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-se rif;
+}
+.box{
+    margin-bottom: 20px;
+}
+.grid-container{
+    display: flex;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 40px;
+}
+.grid-container item i {
+    height: 50vh;
 }
