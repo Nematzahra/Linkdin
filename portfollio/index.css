@@ -24,8 +24,8 @@ body{
     border-radius: 15px ;
     padding: 10%;
 }
-.content{ 
-     height: 90vh;
+.main-container{ 
+     
     background-color: #2a2a2a;
     border-radius: 15px ;
     padding: 40px;
@@ -71,7 +71,17 @@ body{
 .social {
     display: flex;
     justify-content: center;
-    gap: 5px;
+    gap: 15px;
+}
+.social a{
+    height: 24px;
+    width: 24px;
+    margin-bottom: 15px; 
+    filter: grayscale(1) invert(0.7);
+    transition: filter 0.3s ease;
+}
+.social a:hover{
+    filter: grayscale(0) invert(0);
 }
 .navigation{
    
@@ -89,12 +99,48 @@ nav{
  text-decoration: none;
  color: #a0a0a0;
 }
-.active{
+.navigation a:hover{
     color: rgb(229, 131, 25);
 }
-h1{
-    margin: 20px;
-    border-bottom: 4px solid #1e1e1e;
-    bo
-
+nav a.active{
+    color: rgb(229, 131, 25);
 }
+/* .heading{
+    color: #e0e0e0;
+    font-size: 2rem;
+    
+}
+.about .line{
+    width: 40px;
+    height: 5px;
+    background-color: #ffbf00;
+    padding: 0;
+} */
+ .about{
+    margin-top: 3%;
+ }
+ .heading:hover{
+    color: rgb(223, 104, 6);
+ }
+ .grid-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 40px;
+ }
+ .item{
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid #3a3a3a;
+    background-color: #1e1e1e;
+    text-align: center;
+    transition: 0.5s ease, boxshadow 0.3s ease
+ }
+ .item img{
+    height: 50px;
+    width: 50px;
+ }
+ .item:hover{
+    transform: scale(1.1) ;
+    box-shadow: 0px 0px 10px 5px rgb(89, 38, 6);
+ }
+ 
